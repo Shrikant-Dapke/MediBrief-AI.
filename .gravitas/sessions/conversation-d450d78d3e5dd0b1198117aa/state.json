@@ -1,0 +1,40 @@
+{
+  "task_id": "conversation-d450d78d3e5dd0b1198117aa",
+  "session_key": "conversation-d450d78d3e5dd0b1198117aa",
+  "contract": "./contract.json",
+  "phase": "recon",
+  "completed_criteria": [],
+  "pending_criteria": [],
+  "files_touched": [
+    "D:\\work\\Good Projects\\New folder\\docs\\zero_cost_build_plan.md"
+  ],
+  "known_failures": [],
+  "read_files": [
+    "C:\\Users\\dapke\\.gemini\\config\\plugins\\gravitas-native\\skills\\gravitas\\SKILL.md",
+    "C:\\Users\\dapke\\.gemini\\config\\plugins\\gravitas-native\\skills\\gravitas\\references\\recovery.md",
+    "C:\\Users\\dapke\\.gemini\\config\\plugins\\gravitas-native\\skills\\gravitas\\references\\task-contract.md",
+    "D:\\work\\Good Projects\\New folder\\.gravitas\\sessions\\conversation-34e5d229c369dc4707670708\\contract.json",
+    "D:\\work\\Good Projects\\New folder\\.gravitas\\sessions\\conversation-34e5d229c369dc4707670708\\evidence.jsonl",
+    "D:\\work\\Good Projects\\New folder\\.gravitas\\sessions\\conversation-34e5d229c369dc4707670708\\state.json",
+    "D:\\work\\Good Projects\\New folder\\.gravitas\\sessions\\conversation-d450d78d3e5dd0b1198117aa\\contract.json",
+    "D:\\work\\Good Projects\\New folder\\.gravitas\\sessions\\conversation-d450d78d3e5dd0b1198117aa\\evidence.jsonl",
+    "D:\\work\\Good Projects\\New folder\\.gravitas\\sessions\\conversation-d450d78d3e5dd0b1198117aa\\state.json",
+    "D:\\work\\Good Projects\\New folder\\docs\\research_report.md"
+  ],
+  "background_tasks": [],
+  "impact_graph": {
+    "docs/zero_cost_build_plan.md": {
+      "callers": [],
+      "tests": [],
+      "config": [],
+      "importers": [],
+      "symbols": [],
+      "co_changed": []
+    }
+  },
+  "last_successful_action": null,
+  "next_action": "Begin reconnaissance; formalize criteria for strict verification",
+  "created_at": "2026-12-28T12:41:57.070182+00:00",
+  "last_updated": "2026-12-28T12:51:53.162639+00:00",
+  "verification_targets": []
+}

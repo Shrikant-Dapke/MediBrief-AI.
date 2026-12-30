@@ -1,0 +1,12 @@
+{
+  "mode": "implement",
+  "objective": "I want to research and develop a project titled **Medical Report Summarization for Patients using LLMs and RAG**.\n\n**Problem Statement:**\n\nPatients often receive medical reports containing complex terminology, abbreviations, test values, clinical findings and medical observations that are difficult for ordinary people to understand.\n\nThe goal is to develop an AI-powered system that accepts different types of medical reports (blood tests, radiology, pathology, discharge summaries, clinical reports, etc.) and converts them into simple, understandable explanations for patients.\n\nThe system should use Large Language Models (LLMs) for understanding and summarization and Retrieval-Augmented Generation (RAG) to retrieve relevant information from trusted medical knowledge sources.\n\n**Your Task:**\n\nAct as a senior AI/ML research architect. Research the problem and create a comprehensive technical implementation plan.\n\nDo not write code or start implementation yet.\n\nAnalyze the problem, investigate existing approaches, identify technical challenges, propose a suitable architecture, recommend technologies and models, and explain how we can build and evaluate the solution.\n\nExplore potential research gaps and distinguish verified findings from assumptions.\n\nFocus on producing a technically sound, research-oriented solution that can eventually become a working prototype and academic research paper.\n\n**For now, ONLY research, analyze and plan. Do not implement anything.**",
+  "acceptance_criteria": [],
+  "allowed_write_scope": [
+    "D:\\work\\Good Projects\\New folder"
+  ],
+  "budget": "balanced",
+  "advisory": true,
+  "provisional": true,
+  "session_key": "conversation-34e5d229c369dc4707670708"
+}
