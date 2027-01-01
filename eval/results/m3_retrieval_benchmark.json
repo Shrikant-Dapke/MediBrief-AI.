@@ -1,0 +1,1374 @@
+{
+  "benchmark_name": "Medibrief AI Milestone 3 \u2014 100-Query Concept-Anchored Retrieval",
+  "executed_at_utc": "2027-01-01T10:22:59.585203+00:00",
+  "total_queries": 100,
+  "indexed_chunks": 636,
+  "index_build_seconds": 0.01,
+  "model_warmup_seconds": 8.72,
+  "models": {
+    "article_encoder": "ncbi/MedCPT-Article-Encoder",
+    "query_encoder": "ncbi/MedCPT-Query-Encoder",
+    "cross_encoder": "ncbi/MedCPT-Cross-Encoder",
+    "sparse_index": "bm25s",
+    "vector_store": "qdrant-client (local mode)"
+  },
+  "qg3_thresholds": {
+    "recall_at_3_min": 0.9,
+    "mrr_min": 0.85,
+    "beats_single_mode_baselines": true
+  },
+  "qg3_passed": true,
+  "modes": {
+    "bm25": {
+      "overall": {
+        "count": 100,
+        "recall_at_1": 0.89,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "mrr": 0.9417,
+        "mean_latency_ms": 0.9
+      },
+      "by_category": {
+        "clinical_condition": {
+          "count": 20,
+          "recall_at_1": 0.85,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 0.9167,
+          "mean_latency_ms": 0.8
+        },
+        "indian_alias": {
+          "count": 20,
+          "recall_at_1": 0.9,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 0.95,
+          "mean_latency_ms": 0.7
+        },
+        "lay_chv": {
+          "count": 20,
+          "recall_at_1": 0.95,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 0.975,
+          "mean_latency_ms": 1.0
+        },
+        "nci_terminology": {
+          "count": 20,
+          "recall_at_1": 0.9,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 0.95,
+          "mean_latency_ms": 1.1
+        },
+        "us_lab": {
+          "count": 20,
+          "recall_at_1": 0.85,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 0.9167,
+          "mean_latency_ms": 0.8
+        }
+      },
+      "by_target_source": {
+        "chv_lexicon": {
+          "count": 20,
+          "recall_at_1": 0.95,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 0.975,
+          "mean_latency_ms": 1.0
+        },
+        "medlineplus_connect": {
+          "count": 40,
+          "recall_at_1": 0.875,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 0.9333,
+          "mean_latency_ms": 0.7
+        },
+        "medlineplus_topic": {
+          "count": 20,
+          "recall_at_1": 0.85,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 0.9167,
+          "mean_latency_ms": 0.8
+        },
+        "nci_dictionary": {
+          "count": 20,
+          "recall_at_1": 0.9,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 0.95,
+          "mean_latency_ms": 1.1
+        }
+      },
+      "misses_at_3": []
+    },
+    "dense": {
+      "overall": {
+        "count": 100,
+        "recall_at_1": 0.92,
+        "recall_at_3": 0.99,
+        "recall_at_5": 1.0,
+        "mrr": 0.9558,
+        "mean_latency_ms": 19.5
+      },
+      "by_category": {
+        "clinical_condition": {
+          "count": 20,
+          "recall_at_1": 0.95,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 0.975,
+          "mean_latency_ms": 19.1
+        },
+        "indian_alias": {
+          "count": 20,
+          "recall_at_1": 0.9,
+          "recall_at_3": 0.95,
+          "recall_at_5": 1.0,
+          "mrr": 0.9375,
+          "mean_latency_ms": 19.1
+        },
+        "lay_chv": {
+          "count": 20,
+          "recall_at_1": 0.9,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 0.95,
+          "mean_latency_ms": 20.6
+        },
+        "nci_terminology": {
+          "count": 20,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "mean_latency_ms": 19.1
+        },
+        "us_lab": {
+          "count": 20,
+          "recall_at_1": 0.85,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 0.9167,
+          "mean_latency_ms": 19.5
+        }
+      },
+      "by_target_source": {
+        "chv_lexicon": {
+          "count": 20,
+          "recall_at_1": 0.9,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 0.95,
+          "mean_latency_ms": 20.6
+        },
+        "medlineplus_connect": {
+          "count": 40,
+          "recall_at_1": 0.875,
+          "recall_at_3": 0.975,
+          "recall_at_5": 1.0,
+          "mrr": 0.9271,
+          "mean_latency_ms": 19.3
+        },
+        "medlineplus_topic": {
+          "count": 20,
+          "recall_at_1": 0.95,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 0.975,
+          "mean_latency_ms": 19.1
+        },
+        "nci_dictionary": {
+          "count": 20,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "mean_latency_ms": 19.1
+        }
+      },
+      "misses_at_3": [
+        {
+          "query_id": "in_02",
+          "category": "indian_alias",
+          "target_source": "medlineplus_connect",
+          "query": "Explain elevated SGOT enzyme test",
+          "expected_doc_ids": [
+            "medlineplus_connect:ast-test",
+            "chv_open:ast-liver-enzyme"
+          ],
+          "top_doc_ids": [
+            "chv_open:alt-liver-enzyme",
+            "medlineplus_connect:alt-blood-test",
+            "medlineplus_connect:liver-function-tests",
+            "medlineplus_connect:ast-test"
+          ],
+          "first_hit_rank": 4,
+          "hit_at_1": false,
+          "hit_at_3": false,
+          "hit_at_5": true,
+          "reciprocal_rank": 0.25,
+          "status": "grounded",
+          "latency_ms": 19
+        }
+      ]
+    },
+    "hybrid_rrf": {
+      "overall": {
+        "count": 100,
+        "recall_at_1": 0.98,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "mrr": 0.99,
+        "mean_latency_ms": 25.1
+      },
+      "by_category": {
+        "clinical_condition": {
+          "count": 20,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "mean_latency_ms": 21.1
+        },
+        "indian_alias": {
+          "count": 20,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "mean_latency_ms": 31.6
+        },
+        "lay_chv": {
+          "count": 20,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "mean_latency_ms": 22.5
+        },
+        "nci_terminology": {
+          "count": 20,
+          "recall_at_1": 0.95,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 0.975,
+          "mean_latency_ms": 20.4
+        },
+        "us_lab": {
+          "count": 20,
+          "recall_at_1": 0.95,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 0.975,
+          "mean_latency_ms": 29.9
+        }
+      },
+      "by_target_source": {
+        "chv_lexicon": {
+          "count": 20,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "mean_latency_ms": 22.5
+        },
+        "medlineplus_connect": {
+          "count": 40,
+          "recall_at_1": 0.975,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 0.9875,
+          "mean_latency_ms": 30.8
+        },
+        "medlineplus_topic": {
+          "count": 20,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "mean_latency_ms": 21.1
+        },
+        "nci_dictionary": {
+          "count": 20,
+          "recall_at_1": 0.95,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 0.975,
+          "mean_latency_ms": 20.4
+        }
+      },
+      "misses_at_3": []
+    },
+    "hybrid_reranked": {
+      "overall": {
+        "count": 100,
+        "recall_at_1": 0.94,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "mrr": 0.97,
+        "mean_latency_ms": 1605.7
+      },
+      "by_category": {
+        "clinical_condition": {
+          "count": 20,
+          "recall_at_1": 0.95,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 0.975,
+          "mean_latency_ms": 1509.5
+        },
+        "indian_alias": {
+          "count": 20,
+          "recall_at_1": 0.95,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 0.975,
+          "mean_latency_ms": 1667.3
+        },
+        "lay_chv": {
+          "count": 20,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "mean_latency_ms": 1661.2
+        },
+        "nci_terminology": {
+          "count": 20,
+          "recall_at_1": 0.85,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 0.925,
+          "mean_latency_ms": 1532.6
+        },
+        "us_lab": {
+          "count": 20,
+          "recall_at_1": 0.95,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 0.975,
+          "mean_latency_ms": 1658.0
+        }
+      },
+      "by_target_source": {
+        "chv_lexicon": {
+          "count": 20,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "mean_latency_ms": 1661.2
+        },
+        "medlineplus_connect": {
+          "count": 40,
+          "recall_at_1": 0.95,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 0.975,
+          "mean_latency_ms": 1662.7
+        },
+        "medlineplus_topic": {
+          "count": 20,
+          "recall_at_1": 0.95,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 0.975,
+          "mean_latency_ms": 1509.5
+        },
+        "nci_dictionary": {
+          "count": 20,
+          "recall_at_1": 0.85,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 0.925,
+          "mean_latency_ms": 1532.6
+        }
+      },
+      "misses_at_3": []
+    }
+  },
+  "queries": [
+    {
+      "query_id": "us_01",
+      "category": "us_lab",
+      "target_source": "medlineplus_connect",
+      "query": "What does my high ALT blood test mean?",
+      "expected_doc_ids": [
+        "medlineplus_connect:alt-blood-test",
+        "medlineplus_connect:liver-function-tests"
+      ]
+    },
+    {
+      "query_id": "us_02",
+      "category": "us_lab",
+      "target_source": "medlineplus_connect",
+      "query": "Explain AST enzyme result on liver panel",
+      "expected_doc_ids": [
+        "medlineplus_connect:ast-test",
+        "medlineplus_connect:liver-function-tests"
+      ]
+    },
+    {
+      "query_id": "us_03",
+      "category": "us_lab",
+      "target_source": "medlineplus_connect",
+      "query": "What does a high potassium blood test indicate?",
+      "expected_doc_ids": [
+        "medlineplus_connect:potassium-blood-test",
+        "medlineplus_connect:electrolyte-panel"
+      ]
+    },
+    {
+      "query_id": "us_04",
+      "category": "us_lab",
+      "target_source": "medlineplus_connect",
+      "query": "What does serum sodium level measure?",
+      "expected_doc_ids": [
+        "medlineplus_connect:sodium-blood-test",
+        "medlineplus_connect:electrolyte-panel"
+      ]
+    },
+    {
+      "query_id": "us_05",
+      "category": "us_lab",
+      "target_source": "medlineplus_connect",
+      "query": "What is a hemoglobin A1c test used for?",
+      "expected_doc_ids": [
+        "medlineplus_connect:hemoglobin-a1c-hba1c-test",
+        "medlineplus_connect:a1c-test"
+      ]
+    },
+    {
+      "query_id": "us_06",
+      "category": "us_lab",
+      "target_source": "medlineplus_connect",
+      "query": "Why is my TSH thyroid stimulating hormone low?",
+      "expected_doc_ids": [
+        "medlineplus_connect:tsh-thyroid-stimulating-hormone-test",
+        "medlineplus_connect:thyroidtests-html"
+      ]
+    },
+    {
+      "query_id": "us_07",
+      "category": "us_lab",
+      "target_source": "medlineplus_connect",
+      "query": "What does a serum creatinine test show about kidney health?",
+      "expected_doc_ids": [
+        "medlineplus_connect:creatinine-test"
+      ]
+    },
+    {
+      "query_id": "us_08",
+      "category": "us_lab",
+      "target_source": "medlineplus_connect",
+      "query": "What does estimated glomerular filtration rate eGFR mean?",
+      "expected_doc_ids": [
+        "medlineplus_connect:estimated-glomerular-filtration-rate-egfr-and-gfr-tests",
+        "medlineplus_connect:kidneytests-html"
+      ]
+    },
+    {
+      "query_id": "us_09",
+      "category": "us_lab",
+      "target_source": "medlineplus_connect",
+      "query": "Explain blood urea nitrogen BUN lab result",
+      "expected_doc_ids": [
+        "medlineplus_connect:bun-blood-urea-nitrogen"
+      ]
+    },
+    {
+      "query_id": "us_10",
+      "category": "us_lab",
+      "target_source": "medlineplus_connect",
+      "query": "What does low ferritin blood test mean?",
+      "expected_doc_ids": [
+        "medlineplus_connect:ferritin-blood-test"
+      ]
+    },
+    {
+      "query_id": "us_11",
+      "category": "us_lab",
+      "target_source": "medlineplus_connect",
+      "query": "Explain elevated alkaline phosphatase blood test",
+      "expected_doc_ids": [
+        "medlineplus_connect:alkaline-phosphatase",
+        "medlineplus_connect:liver-function-tests"
+      ]
+    },
+    {
+      "query_id": "us_12",
+      "category": "us_lab",
+      "target_source": "medlineplus_connect",
+      "query": "What does gamma-glutamyl transferase GGT test check?",
+      "expected_doc_ids": [
+        "medlineplus_connect:gamma-glutamyl-transferase-ggt-test",
+        "medlineplus_connect:liver-function-tests"
+      ]
+    },
+    {
+      "query_id": "us_13",
+      "category": "us_lab",
+      "target_source": "medlineplus_connect",
+      "query": "What is measured by a bilirubin blood test?",
+      "expected_doc_ids": [
+        "medlineplus_connect:bilirubin-blood-test"
+      ]
+    },
+    {
+      "query_id": "us_14",
+      "category": "us_lab",
+      "target_source": "medlineplus_connect",
+      "query": "What does a high troponin blood test mean?",
+      "expected_doc_ids": [
+        "medlineplus_connect:troponin-test"
+      ]
+    },
+    {
+      "query_id": "us_15",
+      "category": "us_lab",
+      "target_source": "medlineplus_connect",
+      "query": "Explain prothrombin time and INR clotting test",
+      "expected_doc_ids": [
+        "medlineplus_connect:prothrombin-time-test-and-inr-ptinr"
+      ]
+    },
+    {
+      "query_id": "us_16",
+      "category": "us_lab",
+      "target_source": "medlineplus_connect",
+      "query": "What does C-reactive protein CRP blood test measure?",
+      "expected_doc_ids": [
+        "medlineplus_connect:c-reactive-protein-crp-test"
+      ]
+    },
+    {
+      "query_id": "us_17",
+      "category": "us_lab",
+      "target_source": "medlineplus_connect",
+      "query": "What is erythrocyte sedimentation rate ESR test?",
+      "expected_doc_ids": [
+        "medlineplus_connect:erythrocyte-sedimentation-rate-esr"
+      ]
+    },
+    {
+      "query_id": "us_18",
+      "category": "us_lab",
+      "target_source": "medlineplus_connect",
+      "query": "What does mean corpuscular volume MCV show on a CBC?",
+      "expected_doc_ids": [
+        "medlineplus_connect:mcv-mean-corpuscular-volume",
+        "medlineplus_connect:red-blood-cell-rbc-indices"
+      ]
+    },
+    {
+      "query_id": "us_19",
+      "category": "us_lab",
+      "target_source": "medlineplus_connect",
+      "query": "Explain red cell distribution width RDW test result",
+      "expected_doc_ids": [
+        "medlineplus_connect:rdw-red-cell-distribution-width"
+      ]
+    },
+    {
+      "query_id": "us_20",
+      "category": "us_lab",
+      "target_source": "medlineplus_connect",
+      "query": "What does a magnesium blood test evaluate?",
+      "expected_doc_ids": [
+        "medlineplus_connect:magnesium-blood-test"
+      ]
+    },
+    {
+      "query_id": "in_01",
+      "category": "indian_alias",
+      "target_source": "medlineplus_connect",
+      "query": "What does high SGPT level mean on my lab report?",
+      "expected_doc_ids": [
+        "medlineplus_connect:alt-blood-test",
+        "chv_open:alt-liver-enzyme"
+      ]
+    },
+    {
+      "query_id": "in_02",
+      "category": "indian_alias",
+      "target_source": "medlineplus_connect",
+      "query": "Explain elevated SGOT enzyme test",
+      "expected_doc_ids": [
+        "medlineplus_connect:ast-test",
+        "chv_open:ast-liver-enzyme"
+      ]
+    },
+    {
+      "query_id": "in_03",
+      "category": "indian_alias",
+      "target_source": "medlineplus_connect",
+      "query": "What does Sr. Creatinine test measure?",
+      "expected_doc_ids": [
+        "medlineplus_connect:creatinine-test",
+        "chv_open:creatinine-egfr-kidney"
+      ]
+    },
+    {
+      "query_id": "in_04",
+      "category": "indian_alias",
+      "target_source": "medlineplus_connect",
+      "query": "Explain Total Leukocyte Count TLC on blood report",
+      "expected_doc_ids": [
+        "medlineplus_connect:white-blood-count-wbc",
+        "chv_open:wbc-infection-cells"
+      ]
+    },
+    {
+      "query_id": "in_05",
+      "category": "indian_alias",
+      "target_source": "medlineplus_connect",
+      "query": "What is Packed Cell Volume PCV in CBC?",
+      "expected_doc_ids": [
+        "medlineplus_connect:hematocrit-test"
+      ]
+    },
+    {
+      "query_id": "in_06",
+      "category": "indian_alias",
+      "target_source": "medlineplus_connect",
+      "query": "What does FBS fasting blood sugar test check?",
+      "expected_doc_ids": [
+        "medlineplus_connect:blood-glucose-test",
+        "medlineplus_connect:bloodglucose-html",
+        "chv_open:fasting-blood-sugar"
+      ]
+    },
+    {
+      "query_id": "in_07",
+      "category": "indian_alias",
+      "target_source": "medlineplus_connect",
+      "query": "Explain PPBS postprandial blood sugar test",
+      "expected_doc_ids": [
+        "medlineplus_connect:blood-glucose-test",
+        "chv_open:fasting-blood-sugar"
+      ]
+    },
+    {
+      "query_id": "in_08",
+      "category": "indian_alias",
+      "target_source": "medlineplus_connect",
+      "query": "What does RBS random blood sugar measure?",
+      "expected_doc_ids": [
+        "medlineplus_connect:blood-glucose-test",
+        "medlineplus_connect:bloodglucose-html"
+      ]
+    },
+    {
+      "query_id": "in_09",
+      "category": "indian_alias",
+      "target_source": "medlineplus_connect",
+      "query": "What does low Haemoglobin Hb percentage mean?",
+      "expected_doc_ids": [
+        "medlineplus_connect:hemoglobin-test",
+        "chv_open:hemoglobin-oxygen-protein"
+      ]
+    },
+    {
+      "query_id": "in_10",
+      "category": "indian_alias",
+      "target_source": "medlineplus_connect",
+      "query": "Explain TGL lipid profile test result",
+      "expected_doc_ids": [
+        "medlineplus_connect:triglycerides-test",
+        "chv_open:triglycerides-blood-fats"
+      ]
+    },
+    {
+      "query_id": "in_11",
+      "category": "indian_alias",
+      "target_source": "medlineplus_connect",
+      "query": "What does SAP serum alkaline phosphatase test mean?",
+      "expected_doc_ids": [
+        "medlineplus_connect:alkaline-phosphatase"
+      ]
+    },
+    {
+      "query_id": "in_12",
+      "category": "indian_alias",
+      "target_source": "medlineplus_connect",
+      "query": "Explain GGTP liver enzyme blood test",
+      "expected_doc_ids": [
+        "medlineplus_connect:gamma-glutamyl-transferase-ggt-test"
+      ]
+    },
+    {
+      "query_id": "in_13",
+      "category": "indian_alias",
+      "target_source": "medlineplus_connect",
+      "query": "What does low Vit B12 cobalamin result mean?",
+      "expected_doc_ids": [
+        "medlineplus_connect:vitamin-b-test",
+        "chv_open:vitamin-b12-nerve-vitamin"
+      ]
+    },
+    {
+      "query_id": "in_14",
+      "category": "indian_alias",
+      "target_source": "medlineplus_connect",
+      "query": "What does 25-OH Vitamin D deficiency blood test show?",
+      "expected_doc_ids": [
+        "medlineplus_connect:vitamin-d-test",
+        "medlineplus_connect:vitamind-html",
+        "chv_open:vitamin-d-sunshine-vitamin"
+      ]
+    },
+    {
+      "query_id": "in_15",
+      "category": "indian_alias",
+      "target_source": "medlineplus_connect",
+      "query": "Explain Sr. Uric Acid report value",
+      "expected_doc_ids": [
+        "medlineplus_connect:uric-acid-test",
+        "chv_open:uric-acid-gout"
+      ]
+    },
+    {
+      "query_id": "in_16",
+      "category": "indian_alias",
+      "target_source": "medlineplus_connect",
+      "query": "What does FT4 free thyroxine test evaluate?",
+      "expected_doc_ids": [
+        "medlineplus_connect:thyroxine-t4-test",
+        "medlineplus_connect:thyroidtests-html"
+      ]
+    },
+    {
+      "query_id": "in_17",
+      "category": "indian_alias",
+      "target_source": "medlineplus_connect",
+      "query": "What does FT3 free triiodothyronine test measure?",
+      "expected_doc_ids": [
+        "medlineplus_connect:triiodothyronine-t3-tests",
+        "medlineplus_connect:thyroidtests-html"
+      ]
+    },
+    {
+      "query_id": "in_18",
+      "category": "indian_alias",
+      "target_source": "medlineplus_connect",
+      "query": "Explain S. Albumin liver protein blood test",
+      "expected_doc_ids": [
+        "medlineplus_connect:albumin-blood-test"
+      ]
+    },
+    {
+      "query_id": "in_19",
+      "category": "indian_alias",
+      "target_source": "medlineplus_connect",
+      "query": "What does Sr. Calcium blood test check?",
+      "expected_doc_ids": [
+        "medlineplus_connect:calcium-blood-test",
+        "medlineplus_connect:calcium-html"
+      ]
+    },
+    {
+      "query_id": "in_20",
+      "category": "indian_alias",
+      "target_source": "medlineplus_connect",
+      "query": "Explain PT-INR coagulation test result",
+      "expected_doc_ids": [
+        "medlineplus_connect:prothrombin-time-test-and-inr-ptinr",
+        "chv_open:inr-blood-clotting-time"
+      ]
+    },
+    {
+      "query_id": "chv_01",
+      "category": "lay_chv",
+      "target_source": "chv_lexicon",
+      "query": "What is the 3 month average blood sugar test?",
+      "expected_doc_ids": [
+        "chv_open:hba1c-3-month-sugar",
+        "medlineplus_connect:hemoglobin-a1c-hba1c-test",
+        "medlineplus_topic:6308"
+      ]
+    },
+    {
+      "query_id": "chv_02",
+      "category": "lay_chv",
+      "target_source": "chv_lexicon",
+      "query": "What does bad cholesterol mean on my blood report?",
+      "expected_doc_ids": [
+        "chv_open:ldl-bad-cholesterol",
+        "medlineplus_topic:6783",
+        "medlineplus_connect:cholesterol-levels"
+      ]
+    },
+    {
+      "query_id": "chv_03",
+      "category": "lay_chv",
+      "target_source": "chv_lexicon",
+      "query": "Why is good cholesterol called protective cholesterol?",
+      "expected_doc_ids": [
+        "chv_open:hdl-good-cholesterol",
+        "medlineplus_topic:6785",
+        "medlineplus_connect:cholesterol-levels"
+      ]
+    },
+    {
+      "query_id": "chv_04",
+      "category": "lay_chv",
+      "target_source": "chv_lexicon",
+      "query": "What is the kidney waste filter blood test?",
+      "expected_doc_ids": [
+        "chv_open:creatinine-egfr-kidney",
+        "medlineplus_connect:creatinine-test",
+        "medlineplus_connect:estimated-glomerular-filtration-rate-egfr-and-gfr-tests"
+      ]
+    },
+    {
+      "query_id": "chv_05",
+      "category": "lay_chv",
+      "target_source": "chv_lexicon",
+      "query": "What are blood clotting cells called on a blood count?",
+      "expected_doc_ids": [
+        "chv_open:platelets-clotting-cells",
+        "medlineplus_connect:platelet-tests"
+      ]
+    },
+    {
+      "query_id": "chv_06",
+      "category": "lay_chv",
+      "target_source": "chv_lexicon",
+      "query": "What are the infection fighting immune cells in blood?",
+      "expected_doc_ids": [
+        "chv_open:wbc-infection-cells",
+        "medlineplus_connect:white-blood-count-wbc"
+      ]
+    },
+    {
+      "query_id": "chv_07",
+      "category": "lay_chv",
+      "target_source": "chv_lexicon",
+      "query": "What is the yellow bile pigment blood test for jaundice?",
+      "expected_doc_ids": [
+        "chv_open:bilirubin-yellow-pigment",
+        "medlineplus_connect:bilirubin-blood-test",
+        "medlineplus_topic:4452"
+      ]
+    },
+    {
+      "query_id": "chv_08",
+      "category": "lay_chv",
+      "target_source": "chv_lexicon",
+      "query": "What is the sunshine vitamin bone health blood test?",
+      "expected_doc_ids": [
+        "chv_open:vitamin-d-sunshine-vitamin",
+        "medlineplus_connect:vitamin-d-test",
+        "medlineplus_topic:5383"
+      ]
+    },
+    {
+      "query_id": "chv_09",
+      "category": "lay_chv",
+      "target_source": "chv_lexicon",
+      "query": "What is the nerve vitamin blood test for red blood cells?",
+      "expected_doc_ids": [
+        "chv_open:vitamin-b12-nerve-vitamin",
+        "medlineplus_connect:vitamin-b-test"
+      ]
+    },
+    {
+      "query_id": "chv_10",
+      "category": "lay_chv",
+      "target_source": "chv_lexicon",
+      "query": "What blood test checks heart muscle injury during a heart attack?",
+      "expected_doc_ids": [
+        "chv_open:troponin-heart-muscle",
+        "medlineplus_connect:troponin-test"
+      ]
+    },
+    {
+      "query_id": "chv_11",
+      "category": "lay_chv",
+      "target_source": "chv_lexicon",
+      "query": "What is the warfarin blood thinner clotting time check?",
+      "expected_doc_ids": [
+        "chv_open:inr-blood-clotting-time",
+        "medlineplus_connect:prothrombin-time-test-and-inr-ptinr",
+        "medlineplus_topic:4861"
+      ]
+    },
+    {
+      "query_id": "chv_12",
+      "category": "lay_chv",
+      "target_source": "chv_lexicon",
+      "query": "What does fatty liver fat buildup in liver mean?",
+      "expected_doc_ids": [
+        "chv_open:hepatic-steatosis-fatty-liver",
+        "medlineplus_topic:6465"
+      ]
+    },
+    {
+      "query_id": "chv_13",
+      "category": "lay_chv",
+      "target_source": "chv_lexicon",
+      "query": "What blood test checks stored body iron reserves?",
+      "expected_doc_ids": [
+        "chv_open:ferritin-iron-stores",
+        "medlineplus_connect:ferritin-blood-test"
+      ]
+    },
+    {
+      "query_id": "chv_14",
+      "category": "lay_chv",
+      "target_source": "chv_lexicon",
+      "query": "What is the gout joint crystal waste product blood test?",
+      "expected_doc_ids": [
+        "chv_open:uric-acid-gout",
+        "medlineplus_connect:uric-acid-test",
+        "medlineplus_topic:264"
+      ]
+    },
+    {
+      "query_id": "chv_15",
+      "category": "lay_chv",
+      "target_source": "chv_lexicon",
+      "query": "What is the heart rhythm mineral salt electrolyte in blood?",
+      "expected_doc_ids": [
+        "chv_open:potassium-electrolyte",
+        "medlineplus_connect:potassium-blood-test",
+        "medlineplus_topic:5949"
+      ]
+    },
+    {
+      "query_id": "chv_16",
+      "category": "lay_chv",
+      "target_source": "chv_lexicon",
+      "query": "What is the blood salt fluid balance electrolyte test?",
+      "expected_doc_ids": [
+        "chv_open:sodium-electrolyte",
+        "medlineplus_connect:sodium-blood-test",
+        "medlineplus_topic:3666"
+      ]
+    },
+    {
+      "query_id": "chv_17",
+      "category": "lay_chv",
+      "target_source": "chv_lexicon",
+      "query": "What is the oxygen carrying iron protein in red blood cells?",
+      "expected_doc_ids": [
+        "chv_open:hemoglobin-oxygen-protein",
+        "medlineplus_connect:hemoglobin-test",
+        "nci:CDR45108"
+      ]
+    },
+    {
+      "query_id": "chv_18",
+      "category": "lay_chv",
+      "target_source": "chv_lexicon",
+      "query": "What is the thyroid gland control hormone blood test?",
+      "expected_doc_ids": [
+        "chv_open:tsh-thyroid-control",
+        "medlineplus_connect:tsh-thyroid-stimulating-hormone-test",
+        "nci:CDR44559"
+      ]
+    },
+    {
+      "query_id": "chv_19",
+      "category": "lay_chv",
+      "target_source": "chv_lexicon",
+      "query": "What are blood fats measured on a lipid panel?",
+      "expected_doc_ids": [
+        "chv_open:triglycerides-blood-fats",
+        "medlineplus_connect:triglycerides-test",
+        "medlineplus_topic:4277"
+      ]
+    },
+    {
+      "query_id": "chv_20",
+      "category": "lay_chv",
+      "target_source": "chv_lexicon",
+      "query": "What are body inflammation sed rate blood markers?",
+      "expected_doc_ids": [
+        "chv_open:crp-esr-inflammation",
+        "medlineplus_connect:erythrocyte-sedimentation-rate-esr",
+        "medlineplus_connect:c-reactive-protein-crp-test"
+      ]
+    },
+    {
+      "query_id": "nci_01",
+      "category": "nci_terminology",
+      "target_source": "nci_dictionary",
+      "query": "What is a biopsy?",
+      "expected_doc_ids": [
+        "nci:CDR45164",
+        "medlineplus_topic:5921"
+      ]
+    },
+    {
+      "query_id": "nci_02",
+      "category": "nci_terminology",
+      "target_source": "nci_dictionary",
+      "query": "What does benign mean on a pathology report?",
+      "expected_doc_ids": [
+        "nci:CDR45614"
+      ]
+    },
+    {
+      "query_id": "nci_03",
+      "category": "nci_terminology",
+      "target_source": "nci_dictionary",
+      "query": "What does malignant mean in medical terminology?",
+      "expected_doc_ids": [
+        "nci:CDR45772"
+      ]
+    },
+    {
+      "query_id": "nci_04",
+      "category": "nci_terminology",
+      "target_source": "nci_dictionary",
+      "query": "What is metastasis?",
+      "expected_doc_ids": [
+        "nci:CDR46710"
+      ]
+    },
+    {
+      "query_id": "nci_05",
+      "category": "nci_terminology",
+      "target_source": "nci_dictionary",
+      "query": "What is carcinoma?",
+      "expected_doc_ids": [
+        "nci:CDR45963"
+      ]
+    },
+    {
+      "query_id": "nci_06",
+      "category": "nci_terminology",
+      "target_source": "nci_dictionary",
+      "query": "What is neutropenia?",
+      "expected_doc_ids": [
+        "nci:CDR45361"
+      ]
+    },
+    {
+      "query_id": "nci_07",
+      "category": "nci_terminology",
+      "target_source": "nci_dictionary",
+      "query": "What is thrombocytopenia?",
+      "expected_doc_ids": [
+        "nci:CDR45365",
+        "medlineplus_topic:5218"
+      ]
+    },
+    {
+      "query_id": "nci_08",
+      "category": "nci_terminology",
+      "target_source": "nci_dictionary",
+      "query": "What is a leukocyte?",
+      "expected_doc_ids": [
+        "nci:CDR46067",
+        "nci:CDR45993"
+      ]
+    },
+    {
+      "query_id": "nci_09",
+      "category": "nci_terminology",
+      "target_source": "nci_dictionary",
+      "query": "What is a biomarker?",
+      "expected_doc_ids": [
+        "nci:CDR45618"
+      ]
+    },
+    {
+      "query_id": "nci_10",
+      "category": "nci_terminology",
+      "target_source": "nci_dictionary",
+      "query": "What is a tumor marker?",
+      "expected_doc_ids": [
+        "nci:CDR46636"
+      ]
+    },
+    {
+      "query_id": "nci_11",
+      "category": "nci_terminology",
+      "target_source": "nci_dictionary",
+      "query": "What is a lymph node?",
+      "expected_doc_ids": [
+        "nci:CDR45762"
+      ]
+    },
+    {
+      "query_id": "nci_12",
+      "category": "nci_terminology",
+      "target_source": "nci_dictionary",
+      "query": "What does nodule mean on a scan report?",
+      "expected_doc_ids": [
+        "nci:CDR44502"
+      ]
+    },
+    {
+      "query_id": "nci_13",
+      "category": "nci_terminology",
+      "target_source": "nci_dictionary",
+      "query": "What does lesion mean in medical reports?",
+      "expected_doc_ids": [
+        "nci:CDR46324"
+      ]
+    },
+    {
+      "query_id": "nci_14",
+      "category": "nci_terminology",
+      "target_source": "nci_dictionary",
+      "query": "What is a polyp?",
+      "expected_doc_ids": [
+        "nci:CDR45844"
+      ]
+    },
+    {
+      "query_id": "nci_15",
+      "category": "nci_terminology",
+      "target_source": "nci_dictionary",
+      "query": "What is fibrosis?",
+      "expected_doc_ids": [
+        "nci:CDR45690"
+      ]
+    },
+    {
+      "query_id": "nci_16",
+      "category": "nci_terminology",
+      "target_source": "nci_dictionary",
+      "query": "What is cytology?",
+      "expected_doc_ids": [
+        "nci:CDR335081"
+      ]
+    },
+    {
+      "query_id": "nci_17",
+      "category": "nci_terminology",
+      "target_source": "nci_dictionary",
+      "query": "What is histology?",
+      "expected_doc_ids": [
+        "nci:CDR44171"
+      ]
+    },
+    {
+      "query_id": "nci_18",
+      "category": "nci_terminology",
+      "target_source": "nci_dictionary",
+      "query": "What does prognosis mean?",
+      "expected_doc_ids": [
+        "nci:CDR45849"
+      ]
+    },
+    {
+      "query_id": "nci_19",
+      "category": "nci_terminology",
+      "target_source": "nci_dictionary",
+      "query": "What does remission mean?",
+      "expected_doc_ids": [
+        "nci:CDR45867"
+      ]
+    },
+    {
+      "query_id": "nci_20",
+      "category": "nci_terminology",
+      "target_source": "nci_dictionary",
+      "query": "What is neuropathy?",
+      "expected_doc_ids": [
+        "nci:CDR46041",
+        "medlineplus_topic:1465"
+      ]
+    },
+    {
+      "query_id": "cond_01",
+      "category": "clinical_condition",
+      "target_source": "medlineplus_topic",
+      "query": "What is hypothyroidism underactive thyroid?",
+      "expected_doc_ids": [
+        "medlineplus_topic:6175",
+        "nci:CDR44547"
+      ]
+    },
+    {
+      "query_id": "cond_02",
+      "category": "clinical_condition",
+      "target_source": "medlineplus_topic",
+      "query": "What is hyperthyroidism overactive thyroid?",
+      "expected_doc_ids": [
+        "medlineplus_topic:6177",
+        "nci:CDR45717"
+      ]
+    },
+    {
+      "query_id": "cond_03",
+      "category": "clinical_condition",
+      "target_source": "medlineplus_topic",
+      "query": "What is chronic kidney disease?",
+      "expected_doc_ids": [
+        "medlineplus_topic:5987",
+        "medlineplus_topic:91"
+      ]
+    },
+    {
+      "query_id": "cond_04",
+      "category": "clinical_condition",
+      "target_source": "medlineplus_topic",
+      "query": "What is prediabetes?",
+      "expected_doc_ids": [
+        "medlineplus_topic:5784"
+      ]
+    },
+    {
+      "query_id": "cond_05",
+      "category": "clinical_condition",
+      "target_source": "medlineplus_topic",
+      "query": "What is cirrhosis of the liver?",
+      "expected_doc_ids": [
+        "medlineplus_topic:190",
+        "nci:CDR45478"
+      ]
+    },
+    {
+      "query_id": "cond_06",
+      "category": "clinical_condition",
+      "target_source": "medlineplus_topic",
+      "query": "What is jaundice yellowing of skin and eyes?",
+      "expected_doc_ids": [
+        "medlineplus_topic:4452",
+        "nci:CDR46328"
+      ]
+    },
+    {
+      "query_id": "cond_07",
+      "category": "clinical_condition",
+      "target_source": "medlineplus_topic",
+      "query": "What is gout joint inflammation?",
+      "expected_doc_ids": [
+        "medlineplus_topic:264"
+      ]
+    },
+    {
+      "query_id": "cond_08",
+      "category": "clinical_condition",
+      "target_source": "medlineplus_topic",
+      "query": "What is Hodgkin lymphoma?",
+      "expected_doc_ids": [
+        "medlineplus_topic:1262",
+        "nci:CDR270800"
+      ]
+    },
+    {
+      "query_id": "cond_09",
+      "category": "clinical_condition",
+      "target_source": "medlineplus_topic",
+      "query": "What is Crohn's disease?",
+      "expected_doc_ids": [
+        "medlineplus_topic:119"
+      ]
+    },
+    {
+      "query_id": "cond_10",
+      "category": "clinical_condition",
+      "target_source": "medlineplus_topic",
+      "query": "What are gallstones?",
+      "expected_doc_ids": [
+        "medlineplus_topic:4643"
+      ]
+    },
+    {
+      "query_id": "cond_11",
+      "category": "clinical_condition",
+      "target_source": "medlineplus_topic",
+      "query": "What is pancreatitis?",
+      "expected_doc_ids": [
+        "medlineplus_topic:5876"
+      ]
+    },
+    {
+      "query_id": "cond_12",
+      "category": "clinical_condition",
+      "target_source": "medlineplus_topic",
+      "query": "What is metabolic syndrome?",
+      "expected_doc_ids": [
+        "medlineplus_topic:3528"
+      ]
+    },
+    {
+      "query_id": "cond_13",
+      "category": "clinical_condition",
+      "target_source": "medlineplus_topic",
+      "query": "What is hemochromatosis iron overload?",
+      "expected_doc_ids": [
+        "medlineplus_topic:1220"
+      ]
+    },
+    {
+      "query_id": "cond_14",
+      "category": "clinical_condition",
+      "target_source": "medlineplus_topic",
+      "query": "What is thalassemia?",
+      "expected_doc_ids": [
+        "medlineplus_topic:4239"
+      ]
+    },
+    {
+      "query_id": "cond_15",
+      "category": "clinical_condition",
+      "target_source": "medlineplus_topic",
+      "query": "What is sickle cell disease?",
+      "expected_doc_ids": [
+        "medlineplus_topic:402"
+      ]
+    },
+    {
+      "query_id": "cond_16",
+      "category": "clinical_condition",
+      "target_source": "medlineplus_topic",
+      "query": "What is hypoglycemia low blood sugar?",
+      "expected_doc_ids": [
+        "medlineplus_topic:1264",
+        "nci:CDR44114"
+      ]
+    },
+    {
+      "query_id": "cond_17",
+      "category": "clinical_condition",
+      "target_source": "medlineplus_topic",
+      "query": "What is hyperglycemia high blood sugar?",
+      "expected_doc_ids": [
+        "medlineplus_topic:6125",
+        "nci:CDR44208"
+      ]
+    },
+    {
+      "query_id": "cond_18",
+      "category": "clinical_condition",
+      "target_source": "medlineplus_topic",
+      "query": "What is steatotic liver disease?",
+      "expected_doc_ids": [
+        "medlineplus_topic:6465",
+        "chv_open:hepatic-steatosis-fatty-liver"
+      ]
+    },
+    {
+      "query_id": "cond_19",
+      "category": "clinical_condition",
+      "target_source": "medlineplus_topic",
+      "query": "What is aplastic anemia?",
+      "expected_doc_ids": [
+        "medlineplus_topic:5955",
+        "medlineplus_topic:139"
+      ]
+    },
+    {
+      "query_id": "cond_20",
+      "category": "clinical_condition",
+      "target_source": "medlineplus_topic",
+      "query": "What is folic acid vitamin B9?",
+      "expected_doc_ids": [
+        "medlineplus_topic:1611",
+        "medlineplus_connect:vitamin-b-test"
+      ]
+    }
+  ]
+}

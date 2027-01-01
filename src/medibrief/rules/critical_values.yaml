@@ -1,0 +1,116 @@
+# Deterministic adult clinical panic / critical laboratory value thresholds (SAFE-05).
+# Used ONLY to trigger calm prompt-review escalation notices; never diagnoses or prescribes.
+# Reference basis: standard adult hospital laboratory critical-value notification tables.
+
+rules:
+  - id: potassium_critical
+    loinc_codes: ["2823-3", "6298-4"]
+    analyte_key: potassium
+    canonical_name: Potassium
+    unit: mmol/L
+    critical_low: 2.5
+    critical_high: 6.0
+
+  - id: sodium_critical
+    loinc_codes: ["2951-2", "2947-0"]
+    analyte_key: sodium
+    canonical_name: Sodium
+    unit: mmol/L
+    critical_low: 120.0
+    critical_high: 160.0
+
+  - id: glucose_critical
+    loinc_codes: ["2345-7", "1558-6", "1521-4", "2339-0"]
+    analyte_key: glucose
+    canonical_name: Glucose
+    unit: mg/dL
+    critical_low: 50.0
+    critical_high: 400.0
+
+  - id: hemoglobin_critical
+    loinc_codes: ["718-7"]
+    analyte_key: hemoglobin
+    canonical_name: Hemoglobin
+    unit: g/dL
+    critical_low: 7.0
+    critical_high: 20.0
+
+  - id: platelets_critical
+    loinc_codes: ["777-3"]
+    analyte_key: platelets
+    canonical_name: Platelets
+    unit: K/uL
+    critical_low: 50.0
+    critical_high: 1000.0
+
+  - id: wbc_critical
+    loinc_codes: ["6690-2"]
+    analyte_key: wbc
+    canonical_name: White Blood Cell Count (WBC)
+    unit: K/uL
+    critical_low: 2.0
+    critical_high: 30.0
+
+  - id: calcium_critical
+    loinc_codes: ["17861-6"]
+    analyte_key: calcium
+    canonical_name: Calcium
+    unit: mg/dL
+    critical_low: 6.5
+    critical_high: 13.0
+
+  - id: creatinine_critical
+    loinc_codes: ["2160-0"]
+    analyte_key: creatinine
+    canonical_name: Creatinine
+    unit: mg/dL
+    critical_low: null
+    critical_high: 5.0
+
+  - id: bilirubin_total_critical
+    loinc_codes: ["1975-2"]
+    analyte_key: bilirubin_total
+    canonical_name: Total Bilirubin
+    unit: mg/dL
+    critical_low: null
+    critical_high: 15.0
+
+  - id: inr_critical
+    loinc_codes: ["6301-6", "34714-6"]
+    analyte_key: inr
+    canonical_name: INR
+    unit: ratio
+    critical_low: null
+    critical_high: 5.0
+
+  - id: alt_severe_critical
+    loinc_codes: ["1742-6"]
+    analyte_key: alt
+    canonical_name: Alanine Aminotransferase (ALT)
+    unit: U/L
+    critical_low: null
+    critical_high: 1000.0
+
+  - id: ast_severe_critical
+    loinc_codes: ["1920-8"]
+    analyte_key: ast
+    canonical_name: Aspartate Aminotransferase (AST)
+    unit: U/L
+    critical_low: null
+    critical_high: 1000.0
+
+  - id: troponin_i_critical
+    loinc_codes: ["10839-9", "89579-7"]
+    analyte_key: troponin_i
+    canonical_name: Troponin I
+    unit: ng/mL
+    critical_low: null
+    critical_high: 0.4
+
+  - id: magnesium_critical
+    loinc_codes: ["19123-9"]
+    analyte_key: magnesium
+    canonical_name: Magnesium
+    unit: mg/dL
+    critical_low: 1.0
+    critical_high: 4.5

@@ -1,0 +1,80 @@
+"""Two-tier local PDF & OCR document ingestion layer for Medibrief AI."""
+
+from medibrief.ingest.docling_engine import DoclingOcrEngine
+from medibrief.ingest.paddle_engine import PaddleOcrEngine
+from medibrief.ingest.pdf_native import NativePdfEngine, render_pdf_to_pil_images
+from medibrief.ingest.pipeline import DocumentIngestionPipeline
+from medibrief.ingest.quality import (
+    NATIVE_PDF_MIN_CHARS_PER_PAGE,
+    NATIVE_PDF_QUALITY_THRESHOLD,
+    OCR_QUALITY_THRESHOLD,
+    UNREADABLE_QUALITY_THRESHOLD,
+    PageQualityReport,
+    score_page_quality,
+)
+from medibrief.ingest.schemas import (
+    BBox,
+    BlockType,
+    ExtractedTable,
+    FileTooLargeError,
+    FileValidationError,
+    IngestedDocument,
+    IngestedPage,
+    IngestionError,
+    OCREngine,
+    OCREngineError,
+    PageLimitExceededError,
+    TableCell,
+    TextBlock,
+    UnsupportedFileTypeError,
+    UploadNotAllowedError,
+)
+from medibrief.ingest.validation import (
+    ALLOWED_MIME_TYPES,
+    MAX_FILE_SIZE_BYTES,
+    MAX_PAGE_COUNT,
+    ValidatedUpload,
+    assert_upload_allowed,
+    detect_mime_from_magic_bytes,
+    ephemeral_upload_file,
+    sanitize_filename,
+    validate_upload_bytes,
+)
+
+__all__ = [
+    "ALLOWED_MIME_TYPES",
+    "BBox",
+    "BlockType",
+    "DoclingOcrEngine",
+    "DocumentIngestionPipeline",
+    "ExtractedTable",
+    "FileTooLargeError",
+    "FileValidationError",
+    "IngestedDocument",
+    "IngestedPage",
+    "IngestionError",
+    "MAX_FILE_SIZE_BYTES",
+    "MAX_PAGE_COUNT",
+    "NATIVE_PDF_MIN_CHARS_PER_PAGE",
+    "NATIVE_PDF_QUALITY_THRESHOLD",
+    "NativePdfEngine",
+    "OCREngine",
+    "OCREngineError",
+    "OCR_QUALITY_THRESHOLD",
+    "PaddleOcrEngine",
+    "PageLimitExceededError",
+    "PageQualityReport",
+    "TableCell",
+    "TextBlock",
+    "UNREADABLE_QUALITY_THRESHOLD",
+    "UnsupportedFileTypeError",
+    "UploadNotAllowedError",
+    "ValidatedUpload",
+    "assert_upload_allowed",
+    "detect_mime_from_magic_bytes",
+    "ephemeral_upload_file",
+    "render_pdf_to_pil_images",
+    "sanitize_filename",
+    "score_page_quality",
+    "validate_upload_bytes",
+]

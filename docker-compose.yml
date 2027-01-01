@@ -1,0 +1,25 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: medibrief-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-medibrief}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-medibrief_local}
+      POSTGRES_DB: ${POSTGRES_DB:-medibrief}
+    ports:
+      # Bound strictly to loopback so local medical persistence is never exposed on LAN
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - ./data/postgres:/var/lib/postgresql/data
+    command:
+      - "postgres"
+      - "-c"
+      - "shared_buffers=256MB"
+      - "-c"
+      - "max_connections=50"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-medibrief} -d ${POSTGRES_DB:-medibrief}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5

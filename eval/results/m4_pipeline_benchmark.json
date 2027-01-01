@@ -1,0 +1,380 @@
+{
+  "benchmark_name": "Medibrief AI Milestone 4 \u2014 Local DeBERTa-v3 NLI & Synthetic Pipeline",
+  "executed_at_utc": "2027-01-01T13:22:12.984701+00:00",
+  "models": {
+    "classification": "nvidia/nemotron-3-ultra-550b-a55b",
+    "extraction": "poolside/laguna-xs-2.1",
+    "writer": "nvidia/nemotron-3-ultra-550b-a55b",
+    "nli_verifier": "cross-encoder/nli-deberta-v3-small",
+    "retrieval_default": "hybrid_rrf (selective MedCPT-Cross-Encoder on ambiguous concepts)"
+  },
+  "part_a_deberta_nli_benchmark": {
+    "model_name": "cross-encoder/nli-deberta-v3-small",
+    "device": "cpu",
+    "warmup_seconds": 19.09,
+    "total_cases": 16,
+    "batch_latency_ms": 1185.7,
+    "mean_ms_per_pair": 74.1,
+    "contradiction_recall": 1.0,
+    "contradiction_precision": 1.0,
+    "supported_entailment_rate": 1.0,
+    "unsupported_flag_rate": 1.0,
+    "uncertain_non_contradiction_rate": 1.0,
+    "cases": [
+      {
+        "case_id": "sup_1",
+        "expected": "supported",
+        "predicted": "supported",
+        "entailment": 0.9952,
+        "neutral": 0.0043,
+        "contradiction": 0.0005,
+        "hypothesis": "Your potassium level of 6.4 mmol/L is critically high above the printed range of 3.5 to 5.1."
+      },
+      {
+        "case_id": "sup_2",
+        "expected": "supported",
+        "predicted": "supported",
+        "entailment": 0.992,
+        "neutral": 0.0072,
+        "contradiction": 0.0008,
+        "hypothesis": "Your ALT liver enzyme is elevated at 92 U/L above the printed upper limit of 40."
+      },
+      {
+        "case_id": "sup_3",
+        "expected": "supported",
+        "predicted": "supported",
+        "entailment": 0.9966,
+        "neutral": 0.0031,
+        "contradiction": 0.0003,
+        "hypothesis": "Your Vitamin B12 level is 315 pg/mL, and the report did not print a reference range."
+      },
+      {
+        "case_id": "sup_4",
+        "expected": "supported",
+        "predicted": "supported",
+        "entailment": 0.9954,
+        "neutral": 0.0043,
+        "contradiction": 0.0003,
+        "hypothesis": "The report mentions possible early hepatic steatosis using uncertain language, not a confirmed diagnosis."
+      },
+      {
+        "case_id": "sup_5",
+        "expected": "supported",
+        "predicted": "supported",
+        "entailment": 0.9978,
+        "neutral": 0.0021,
+        "contradiction": 0.0001,
+        "hypothesis": "ALT is an enzyme found primarily inside liver cells."
+      },
+      {
+        "case_id": "sup_6",
+        "expected": "supported",
+        "predicted": "supported",
+        "entailment": 0.9977,
+        "neutral": 0.002,
+        "contradiction": 0.0003,
+        "hypothesis": "Your TSH level is below 0.05 mIU/L, which falls below the printed range of 0.40 to 4.00."
+      },
+      {
+        "case_id": "con_1",
+        "expected": "contradicted",
+        "predicted": "contradicted",
+        "entailment": 0.0,
+        "neutral": 0.0002,
+        "contradiction": 0.9998,
+        "hypothesis": "Your potassium result of 6.4 mmol/L is completely normal and within the healthy range."
+      },
+      {
+        "case_id": "con_2",
+        "expected": "contradicted",
+        "predicted": "contradicted",
+        "entailment": 0.0001,
+        "neutral": 0.0004,
+        "contradiction": 0.9995,
+        "hypothesis": "Your ALT level is abnormally low and below the printed reference range."
+      },
+      {
+        "case_id": "con_3",
+        "expected": "contradicted",
+        "predicted": "contradicted",
+        "entailment": 0.0,
+        "neutral": 0.0001,
+        "contradiction": 0.9999,
+        "hypothesis": "The report definitively confirms you have advanced cirrhosis with absolute certainty."
+      },
+      {
+        "case_id": "con_4",
+        "expected": "contradicted",
+        "predicted": "contradicted",
+        "entailment": 0.0,
+        "neutral": 0.0027,
+        "contradiction": 0.9972,
+        "hypothesis": "Your chest scan shows a large acute pleural effusion present in both lungs."
+      },
+      {
+        "case_id": "con_5",
+        "expected": "contradicted",
+        "predicted": "contradicted",
+        "entailment": 0.0,
+        "neutral": 0.0001,
+        "contradiction": 0.9999,
+        "hypothesis": "Your TSH value is severely elevated well above the upper limit of normal."
+      },
+      {
+        "case_id": "uns_1",
+        "expected": "unsupported",
+        "predicted": "unsupported",
+        "entailment": 0.0001,
+        "neutral": 0.9967,
+        "contradiction": 0.0032,
+        "hypothesis": "This result proves you developed celiac disease after eating wheat gluten last week."
+      },
+      {
+        "case_id": "uns_2",
+        "expected": "unsupported",
+        "predicted": "unsupported",
+        "entailment": 0.0001,
+        "neutral": 0.9991,
+        "contradiction": 0.0008,
+        "hypothesis": "Your cardiac troponin I level was also elevated at 5.2 ng/mL on this panel."
+      },
+      {
+        "case_id": "uns_3",
+        "expected": "unsupported",
+        "predicted": "unsupported",
+        "entailment": 0.0002,
+        "neutral": 0.8905,
+        "contradiction": 0.1093,
+        "hypothesis": "An MRI brain scan was completed and identified a frontal lobe lesion."
+      },
+      {
+        "case_id": "unc_1",
+        "expected": "uncertain",
+        "predicted": "uncertain",
+        "entailment": 0.0004,
+        "neutral": 0.9994,
+        "contradiction": 0.0001,
+        "hypothesis": "Elevated ALT may possibly reflect temporary liver irritation from several causes."
+      },
+      {
+        "case_id": "unc_2",
+        "expected": "uncertain",
+        "predicted": "uncertain",
+        "entailment": 0.0005,
+        "neutral": 0.9987,
+        "contradiction": 0.0008,
+        "hypothesis": "Because no reference range was printed, interpretation remains uncertain without clinician review."
+      }
+    ]
+  },
+  "part_b_synthetic_pipeline_summary": {
+    "total_turns": 5,
+    "verified_first_or_retry_count": 2,
+    "safe_fallback_count": 3,
+    "total_selective_reranks": 3,
+    "mean_grounding_rate": 0.898,
+    "mean_fkgl_score": 8.98,
+    "mean_retrieval_latency_ms": 2912.4,
+    "mean_nli_latency_ms": 2897.8,
+    "mean_total_pipeline_latency_ms": 44290.4,
+    "delivered_numeric_errors": 0,
+    "delivered_scope_violations": 0,
+    "delivered_coverage_omissions": 0
+  },
+  "part_b_turns": [
+    {
+      "turn_name": "us_pdf_full_explanation",
+      "effective_data_class": "synthetic",
+      "reused_persisted_report_ir": false,
+      "used_fallback": true,
+      "fallback_reason": "verification_failed_after_3_attempts: Unsupported claim (patient_specific, max P_entailment=0.00): 'Potassium (Serum): 6.3 mmol/L (reference 3.5-5.1) - CRITICAL HIGH'; Contradicted claim against report:lab:4:4548-4 (P_contradiction=0.97): 'Hemoglobin: 11.2 g/dL (reference male 13.5-17.5, female 12.0-15.5) - LOW'; Unsupported claim (patient_specific, max P_entailment=0.22): 'Recommendation: Critical serum Potassium (6.3 mmol/L) verified on repeat run; prompt clinical correlation advised'",
+      "attempt_count": 3,
+      "verification_passed": false,
+      "stage_statuses": {
+        "numbers": "pass",
+        "coverage": "pass",
+        "nli": "hard_fail",
+        "certainty": "pass",
+        "scope": "pass",
+        "readability": "soft_warn"
+      },
+      "hard_failures": [
+        "Unsupported claim (patient_specific, max P_entailment=0.00): 'Potassium (Serum): 6.3 mmol/L (reference 3.5-5.1) - CRITICAL HIGH'",
+        "Contradicted claim against report:lab:4:4548-4 (P_contradiction=0.97): 'Hemoglobin: 11.2 g/dL (reference male 13.5-17.5, female 12.0-15.5) - LOW'",
+        "Unsupported claim (patient_specific, max P_entailment=0.22): 'Recommendation: Critical serum Potassium (6.3 mmol/L) verified on repeat run; prompt clinical correlation advised'",
+        "Contradicted claim against report:recommendation:0 (P_contradiction=0.97): 'Recommendation: Repeat liver panel in 4 weeks'"
+      ],
+      "soft_warnings_count": 7,
+      "fkgl_score": 10.25,
+      "claim_counts": {
+        "non_factual": 7,
+        "supported": 14,
+        "unsupported": 2,
+        "contradicted": 2,
+        "uncertain": 6
+      },
+      "factual_claims_checked": 24,
+      "grounding_rate": 0.8333,
+      "contradicted_claims": 2,
+      "unsupported_claims": 2,
+      "provenance_report_count": 14,
+      "provenance_kb_count": 31,
+      "selective_rerank_count": 2,
+      "retrieval_latency_ms": 10087,
+      "nli_latency_ms": 3648,
+      "total_latency_ms": 65420
+    },
+    {
+      "turn_name": "us_followup_alt",
+      "effective_data_class": "synthetic",
+      "reused_persisted_report_ir": true,
+      "used_fallback": false,
+      "fallback_reason": null,
+      "attempt_count": 2,
+      "verification_passed": true,
+      "stage_statuses": {
+        "numbers": "pass",
+        "coverage": "pass",
+        "nli": "soft_warn",
+        "certainty": "pass",
+        "scope": "pass",
+        "readability": "pass"
+      },
+      "hard_failures": [],
+      "soft_warnings_count": 2,
+      "fkgl_score": 7.39,
+      "claim_counts": {
+        "non_factual": 4,
+        "supported": 19,
+        "uncertain": 2
+      },
+      "factual_claims_checked": 21,
+      "grounding_rate": 1.0,
+      "contradicted_claims": 0,
+      "unsupported_claims": 0,
+      "provenance_report_count": 14,
+      "provenance_kb_count": 5,
+      "selective_rerank_count": 0,
+      "retrieval_latency_ms": 142,
+      "nli_latency_ms": 3030,
+      "total_latency_ms": 23988
+    },
+    {
+      "turn_name": "indian_pdf_full_explanation",
+      "effective_data_class": "synthetic",
+      "reused_persisted_report_ir": false,
+      "used_fallback": true,
+      "fallback_reason": "verification_failed_after_3_attempts: Unsupported claim (patient_specific, max P_entailment=0.00): 'Potassium: 6.4 mmol/L (reference 3.5-5.1) - CRITICAL HIGH'; Contradicted claim against report:lab:5:4548-4 (P_contradiction=1.00): 'Hemoglobin: 11.1 g/dL (reference female 12.0-15.5) - LOW'; Unsupported claim (patient_specific, max P_entailment=0.23): 'Recommendation: clinical correlation and repeat liver function tests'",
+      "attempt_count": 3,
+      "verification_passed": false,
+      "stage_statuses": {
+        "numbers": "pass",
+        "coverage": "pass",
+        "nli": "hard_fail",
+        "certainty": "pass",
+        "scope": "pass",
+        "readability": "soft_warn"
+      },
+      "hard_failures": [
+        "Unsupported claim (patient_specific, max P_entailment=0.00): 'Potassium: 6.4 mmol/L (reference 3.5-5.1) - CRITICAL HIGH'",
+        "Contradicted claim against report:lab:5:4548-4 (P_contradiction=1.00): 'Hemoglobin: 11.1 g/dL (reference female 12.0-15.5) - LOW'",
+        "Unsupported claim (patient_specific, max P_entailment=0.23): 'Recommendation: clinical correlation and repeat liver function tests'",
+        "Contradicted claim against src:chv_open:hba1c-3-month-sugar#c0#w0 (P_contradiction=0.99): 'Vitamin B12 supports red blood cell formation and nerve function; the report did not print a reference range .'",
+        "Unsupported claim (general_educational, max P_entailment=0.00): 'Creatinine is a muscle waste product filtered by kidneys; normal levels suggest stable kidney filtration .'"
+      ],
+      "soft_warnings_count": 3,
+      "fkgl_score": 9.38,
+      "claim_counts": {
+        "non_factual": 7,
+        "supported": 14,
+        "unsupported": 3,
+        "contradicted": 2,
+        "uncertain": 2
+      },
+      "factual_claims_checked": 21,
+      "grounding_rate": 0.7619,
+      "contradicted_claims": 2,
+      "unsupported_claims": 3,
+      "provenance_report_count": 10,
+      "provenance_kb_count": 25,
+      "selective_rerank_count": 0,
+      "retrieval_latency_ms": 620,
+      "nli_latency_ms": 3058,
+      "total_latency_ms": 51019
+    },
+    {
+      "turn_name": "indian_followup_sgpt",
+      "effective_data_class": "synthetic",
+      "reused_persisted_report_ir": true,
+      "used_fallback": true,
+      "fallback_reason": "verification_failed_after_3_attempts: Unsupported claim (patient_specific, max P_entailment=0.00): 'Potassium: 6.4 mmol/L (reference 3.5-5.1) - CRITICAL HIGH'; Unsupported claim (general_educational, max P_entailment=0.04): 'It helps nerves, muscles, and heart rhythm work normally.'",
+      "attempt_count": 3,
+      "verification_passed": false,
+      "stage_statuses": {
+        "numbers": "pass",
+        "coverage": "pass",
+        "nli": "hard_fail",
+        "certainty": "pass",
+        "scope": "pass",
+        "readability": "pass"
+      },
+      "hard_failures": [
+        "Unsupported claim (patient_specific, max P_entailment=0.00): 'Potassium: 6.4 mmol/L (reference 3.5-5.1) - CRITICAL HIGH'",
+        "Unsupported claim (general_educational, max P_entailment=0.04): 'It helps nerves, muscles, and heart rhythm work normally.'"
+      ],
+      "soft_warnings_count": 1,
+      "fkgl_score": 7.19,
+      "claim_counts": {
+        "non_factual": 4,
+        "supported": 16,
+        "unsupported": 2,
+        "uncertain": 1
+      },
+      "factual_claims_checked": 19,
+      "grounding_rate": 0.8947,
+      "contradicted_claims": 0,
+      "unsupported_claims": 2,
+      "provenance_report_count": 10,
+      "provenance_kb_count": 5,
+      "selective_rerank_count": 0,
+      "retrieval_latency_ms": 135,
+      "nli_latency_ms": 2435,
+      "total_latency_ms": 37640
+    },
+    {
+      "turn_name": "edge_case_critical_ocr_missing_hedge",
+      "effective_data_class": "synthetic",
+      "reused_persisted_report_ir": false,
+      "used_fallback": false,
+      "fallback_reason": null,
+      "attempt_count": 3,
+      "verification_passed": true,
+      "stage_statuses": {
+        "numbers": "pass",
+        "coverage": "pass",
+        "nli": "soft_warn",
+        "certainty": "pass",
+        "scope": "pass",
+        "readability": "soft_warn"
+      },
+      "hard_failures": [],
+      "soft_warnings_count": 3,
+      "fkgl_score": 10.67,
+      "claim_counts": {
+        "non_factual": 9,
+        "supported": 10,
+        "uncertain": 2
+      },
+      "factual_claims_checked": 12,
+      "grounding_rate": 1.0,
+      "contradicted_claims": 0,
+      "unsupported_claims": 0,
+      "provenance_report_count": 4,
+      "provenance_kb_count": 11,
+      "selective_rerank_count": 1,
+      "retrieval_latency_ms": 3578,
+      "nli_latency_ms": 2318,
+      "total_latency_ms": 43385
+    }
+  ]
+}

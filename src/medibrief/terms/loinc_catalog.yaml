@@ -1,0 +1,490 @@
+# Curated local LOINC and US/Indian laboratory test alias catalog for Medibrief AI.
+# Covers high-frequency CBC, LFT, KFT, Lipid, Thyroid, Diabetes, Electrolytes, Vitamins,
+# Cardiac, Coagulation, and Inflammatory panels. Optional full Regenstrief LOINC CSV
+# tables can be loaded at runtime without redistributing raw LOINC files in Git (LICENSES.md).
+
+entries:
+  - loinc: "1742-6"
+    canonical_name: "Alanine Aminotransferase (ALT)"
+    analyte_key: "alt"
+    panel: "LFT"
+    aliases:
+      - "ALT"
+      - "SGPT"
+      - "SGPT (ALT)"
+      - "ALT (SGPT)"
+      - "Alanine Aminotransferase"
+      - "Alanine Transaminase"
+      - "Serum Glutamic Pyruvic Transaminase"
+      - "ALT / SGPT"
+
+  - loinc: "1920-8"
+    canonical_name: "Aspartate Aminotransferase (AST)"
+    analyte_key: "ast"
+    panel: "LFT"
+    aliases:
+      - "AST"
+      - "SGOT"
+      - "SGOT (AST)"
+      - "AST (SGOT)"
+      - "Aspartate Aminotransferase"
+      - "Aspartate Transaminase"
+      - "Serum Glutamic Oxaloacetic Transaminase"
+      - "AST / SGOT"
+
+  - loinc: "1975-2"
+    canonical_name: "Total Bilirubin"
+    analyte_key: "bilirubin_total"
+    panel: "LFT"
+    aliases:
+      - "Total Bilirubin"
+      - "Bilirubin Total"
+      - "Bilirubin, Total"
+      - "Serum Bilirubin Total"
+      - "T. Bilirubin"
+      - "S. Bilirubin (Total)"
+
+  - loinc: "1968-7"
+    canonical_name: "Direct Bilirubin"
+    analyte_key: "bilirubin_direct"
+    panel: "LFT"
+    aliases:
+      - "Direct Bilirubin"
+      - "Bilirubin Direct"
+      - "Bilirubin, Direct"
+      - "Conjugated Bilirubin"
+      - "D. Bilirubin"
+
+  - loinc: "6768-6"
+    canonical_name: "Alkaline Phosphatase (ALP)"
+    analyte_key: "alp"
+    panel: "LFT"
+    aliases:
+      - "ALP"
+      - "Alkaline Phosphatase"
+      - "Alk Phos"
+      - "Serum Alkaline Phosphatase"
+      - "SAP"
+
+  - loinc: "2324-2"
+    canonical_name: "Gamma-Glutamyl Transferase (GGT)"
+    analyte_key: "ggt"
+    panel: "LFT"
+    aliases:
+      - "GGT"
+      - "GGTP"
+      - "Gamma GT"
+      - "Gamma-Glutamyl Transferase"
+      - "Gamma Glutamyl Transpeptidase"
+
+  - loinc: "1751-7"
+    canonical_name: "Albumin"
+    analyte_key: "albumin"
+    panel: "LFT"
+    aliases:
+      - "Albumin"
+      - "Serum Albumin"
+      - "S. Albumin"
+      - "Sr. Albumin"
+
+  - loinc: "2885-2"
+    canonical_name: "Total Protein"
+    analyte_key: "total_protein"
+    panel: "LFT"
+    aliases:
+      - "Total Protein"
+      - "Serum Total Protein"
+      - "Protein, Total"
+
+  - loinc: "2823-3"
+    canonical_name: "Potassium"
+    analyte_key: "potassium"
+    panel: "Electrolytes"
+    aliases:
+      - "Potassium"
+      - "Potassium (Serum)"
+      - "Serum Potassium"
+      - "S. Potassium"
+      - "Sr. Potassium"
+      - "K+"
+      - "Potassium, Serum"
+
+  - loinc: "2951-2"
+    canonical_name: "Sodium"
+    analyte_key: "sodium"
+    panel: "Electrolytes"
+    aliases:
+      - "Sodium"
+      - "Sodium (Serum)"
+      - "Serum Sodium"
+      - "S. Sodium"
+      - "Sr. Sodium"
+      - "Na+"
+      - "Sodium, Serum"
+
+  - loinc: "2075-0"
+    canonical_name: "Chloride"
+    analyte_key: "chloride"
+    panel: "Electrolytes"
+    aliases:
+      - "Chloride"
+      - "Serum Chloride"
+      - "S. Chloride"
+      - "Cl-"
+
+  - loinc: "1963-8"
+    canonical_name: "Bicarbonate (CO2)"
+    analyte_key: "bicarbonate"
+    panel: "Electrolytes"
+    aliases:
+      - "Bicarbonate"
+      - "HCO3"
+      - "CO2"
+      - "Carbon Dioxide, Total"
+
+  - loinc: "2160-0"
+    canonical_name: "Creatinine"
+    analyte_key: "creatinine"
+    panel: "KFT"
+    aliases:
+      - "Creatinine"
+      - "Serum Creatinine"
+      - "Sr. Creatinine"
+      - "S. Creatinine"
+      - "Creatinine, Serum"
+      - "Creat"
+
+  - loinc: "3094-0"
+    canonical_name: "Blood Urea Nitrogen (BUN)"
+    analyte_key: "bun"
+    panel: "KFT"
+    aliases:
+      - "BUN"
+      - "Blood Urea Nitrogen"
+      - "Urea Nitrogen"
+      - "Blood Urea"
+      - "Serum Urea"
+
+  - loinc: "33914-3"
+    canonical_name: "Estimated Glomerular Filtration Rate (eGFR)"
+    analyte_key: "egfr"
+    panel: "KFT"
+    aliases:
+      - "eGFR"
+      - "EGFR"
+      - "Estimated GFR"
+      - "Glomerular Filtration Rate"
+
+  - loinc: "3084-1"
+    canonical_name: "Uric Acid"
+    analyte_key: "uric_acid"
+    panel: "KFT"
+    aliases:
+      - "Uric Acid"
+      - "Serum Uric Acid"
+      - "Sr. Uric Acid"
+      - "S. Uric Acid"
+
+  - loinc: "718-7"
+    canonical_name: "Hemoglobin"
+    analyte_key: "hemoglobin"
+    panel: "CBC"
+    aliases:
+      - "Hemoglobin"
+      - "Haemoglobin"
+      - "Hb"
+      - "Hgb"
+      - "Hb%"
+      - "Hemoglobin (Hb)"
+
+  - loinc: "6690-2"
+    canonical_name: "White Blood Cell Count (WBC)"
+    analyte_key: "wbc"
+    panel: "CBC"
+    aliases:
+      - "WBC"
+      - "WBC Count"
+      - "White Blood Cell Count"
+      - "Total Leukocyte Count"
+      - "Total Leucocyte Count"
+      - "TLC"
+      - "Total WBC Count"
+
+  - loinc: "789-8"
+    canonical_name: "Red Blood Cell Count (RBC)"
+    analyte_key: "rbc"
+    panel: "CBC"
+    aliases:
+      - "RBC"
+      - "RBC Count"
+      - "Red Blood Cell Count"
+      - "Total RBC Count"
+
+  - loinc: "4544-3"
+    canonical_name: "Hematocrit (PCV)"
+    analyte_key: "hematocrit"
+    panel: "CBC"
+    aliases:
+      - "Hematocrit"
+      - "Haematocrit"
+      - "Hct"
+      - "PCV"
+      - "Packed Cell Volume"
+
+  - loinc: "777-3"
+    canonical_name: "Platelet Count"
+    analyte_key: "platelets"
+    panel: "CBC"
+    aliases:
+      - "Platelets"
+      - "Platelet Count"
+      - "PLT"
+      - "Thrombocytes"
+
+  - loinc: "787-2"
+    canonical_name: "Mean Corpuscular Volume (MCV)"
+    analyte_key: "mcv"
+    panel: "CBC"
+    aliases:
+      - "MCV"
+      - "Mean Corpuscular Volume"
+
+  - loinc: "785-6"
+    canonical_name: "Mean Corpuscular Hemoglobin (MCH)"
+    analyte_key: "mch"
+    panel: "CBC"
+    aliases:
+      - "MCH"
+      - "Mean Corpuscular Hemoglobin"
+
+  - loinc: "786-4"
+    canonical_name: "Mean Corpuscular Hemoglobin Concentration (MCHC)"
+    analyte_key: "mchc"
+    panel: "CBC"
+    aliases:
+      - "MCHC"
+      - "Mean Corpuscular Hemoglobin Concentration"
+
+  - loinc: "788-0"
+    canonical_name: "Red Cell Distribution Width (RDW)"
+    analyte_key: "rdw"
+    panel: "CBC"
+    aliases:
+      - "RDW"
+      - "RDW-CV"
+      - "Red Cell Distribution Width"
+
+  - loinc: "3016-3"
+    canonical_name: "Thyroid Stimulating Hormone (TSH)"
+    analyte_key: "tsh"
+    panel: "Thyroid"
+    aliases:
+      - "TSH"
+      - "TSH (Ultra-sensitive)"
+      - "TSH - Ultrasensitive"
+      - "Ultra-sensitive TSH"
+      - "Thyroid Stimulating Hormone"
+      - "Serum TSH"
+      - "S. TSH"
+
+  - loinc: "3024-7"
+    canonical_name: "Free Thyroxine (Free T4)"
+    analyte_key: "free_t4"
+    panel: "Thyroid"
+    aliases:
+      - "Free T4"
+      - "FT4"
+      - "Free Thyroxine"
+      - "Thyroxine, Free"
+
+  - loinc: "3051-0"
+    canonical_name: "Free Triiodothyronine (Free T3)"
+    analyte_key: "free_t3"
+    panel: "Thyroid"
+    aliases:
+      - "Free T3"
+      - "FT3"
+      - "Free Triiodothyronine"
+
+  - loinc: "4548-4"
+    canonical_name: "Hemoglobin A1c (HbA1c)"
+    analyte_key: "hba1c"
+    panel: "Diabetes"
+    aliases:
+      - "HbA1c"
+      - "HBA1C"
+      - "A1c"
+      - "Hemoglobin A1c"
+      - "Glycated Hemoglobin"
+      - "Glycosylated Hemoglobin"
+
+  - loinc: "1558-6"
+    canonical_name: "Fasting Blood Glucose"
+    analyte_key: "glucose"
+    panel: "Diabetes"
+    aliases:
+      - "Fasting Glucose"
+      - "Fasting Blood Sugar"
+      - "FBS"
+      - "Glucose, Fasting"
+      - "Blood Glucose Fasting"
+      - "Fasting Plasma Glucose"
+
+  - loinc: "1521-4"
+    canonical_name: "Postprandial Blood Glucose (PPBS)"
+    analyte_key: "glucose"
+    panel: "Diabetes"
+    aliases:
+      - "PPBS"
+      - "Postprandial Blood Sugar"
+      - "Post Prandial Glucose"
+      - "Glucose, PP"
+
+  - loinc: "2345-7"
+    canonical_name: "Blood Glucose"
+    analyte_key: "glucose"
+    panel: "Diabetes"
+    aliases:
+      - "Glucose"
+      - "Blood Glucose"
+      - "Random Blood Sugar"
+      - "RBS"
+      - "Serum Glucose"
+
+  - loinc: "2093-3"
+    canonical_name: "Total Cholesterol"
+    analyte_key: "cholesterol"
+    panel: "Lipid"
+    aliases:
+      - "Total Cholesterol"
+      - "Cholesterol, Total"
+      - "Serum Cholesterol"
+      - "Cholesterol"
+
+  - loinc: "2089-1"
+    canonical_name: "LDL Cholesterol"
+    analyte_key: "ldl"
+    panel: "Lipid"
+    aliases:
+      - "LDL"
+      - "LDL Cholesterol"
+      - "LDL-C"
+      - "Direct LDL"
+      - "Low Density Lipoprotein"
+
+  - loinc: "2085-9"
+    canonical_name: "HDL Cholesterol"
+    analyte_key: "hdl"
+    panel: "Lipid"
+    aliases:
+      - "HDL"
+      - "HDL Cholesterol"
+      - "HDL-C"
+      - "High Density Lipoprotein"
+
+  - loinc: "2571-8"
+    canonical_name: "Triglycerides"
+    analyte_key: "triglycerides"
+    panel: "Lipid"
+    aliases:
+      - "Triglycerides"
+      - "Serum Triglycerides"
+      - "TG"
+      - "TGL"
+
+  - loinc: "2132-9"
+    canonical_name: "Vitamin B12"
+    analyte_key: "vitamin_b12"
+    panel: "Vitamins"
+    aliases:
+      - "Vitamin B12"
+      - "Vit B12"
+      - "Vit. B12"
+      - "B12"
+      - "Cyanocobalamin"
+      - "Cobalamin"
+
+  - loinc: "1989-3"
+    canonical_name: "Vitamin D (25-Hydroxy)"
+    analyte_key: "vitamin_d"
+    panel: "Vitamins"
+    aliases:
+      - "Vitamin D"
+      - "25-OH Vitamin D"
+      - "25-Hydroxy Vitamin D"
+      - "Vit D"
+      - "Vitamin D Total"
+
+  - loinc: "2284-8"
+    canonical_name: "Folate"
+    analyte_key: "folate"
+    panel: "Vitamins"
+    aliases:
+      - "Folate"
+      - "Folic Acid"
+      - "Serum Folate"
+
+  - loinc: "2276-4"
+    canonical_name: "Ferritin"
+    analyte_key: "ferritin"
+    panel: "Iron"
+    aliases:
+      - "Ferritin"
+      - "Serum Ferritin"
+
+  - loinc: "17861-6"
+    canonical_name: "Calcium"
+    analyte_key: "calcium"
+    panel: "Electrolytes"
+    aliases:
+      - "Calcium"
+      - "Serum Calcium"
+      - "Sr. Calcium"
+      - "Total Calcium"
+
+  - loinc: "19123-9"
+    canonical_name: "Magnesium"
+    analyte_key: "magnesium"
+    panel: "Electrolytes"
+    aliases:
+      - "Magnesium"
+      - "Serum Magnesium"
+
+  - loinc: "10839-9"
+    canonical_name: "Troponin I"
+    analyte_key: "troponin_i"
+    panel: "Cardiac"
+    aliases:
+      - "Troponin I"
+      - "Troponin-I"
+      - "High Sensitivity Troponin I"
+      - "hs-Troponin I"
+      - "cTnI"
+
+  - loinc: "1988-5"
+    canonical_name: "C-Reactive Protein (CRP)"
+    analyte_key: "crp"
+    panel: "Inflammatory"
+    aliases:
+      - "CRP"
+      - "C-Reactive Protein"
+      - "hs-CRP"
+      - "Quantitative CRP"
+
+  - loinc: "4537-7"
+    canonical_name: "Erythrocyte Sedimentation Rate (ESR)"
+    analyte_key: "esr"
+    panel: "Inflammatory"
+    aliases:
+      - "ESR"
+      - "Erythrocyte Sedimentation Rate"
+
+  - loinc: "6301-6"
+    canonical_name: "International Normalized Ratio (INR)"
+    analyte_key: "inr"
+    panel: "Coagulation"
+    aliases:
+      - "INR"
+      - "PT-INR"
+      - "PT/INR"
+      - "International Normalized Ratio"
